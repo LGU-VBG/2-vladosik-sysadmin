@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "Ustinov_variant_15/1.0.0": {
+        "runtime": {
+          "Ustinov_variant_15.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ustinov_variant_15/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
