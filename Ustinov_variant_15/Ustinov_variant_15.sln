@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34931.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ustinov_variant_15", "Ustinov_variant_15\Ustinov_variant_15.csproj", "{EC1A6F0C-F313-4ADC-9344-A822BBC78752}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC1A6F0C-F313-4ADC-9344-A822BBC78752}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC1A6F0C-F313-4ADC-9344-A822BBC78752}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC1A6F0C-F313-4ADC-9344-A822BBC78752}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC1A6F0C-F313-4ADC-9344-A822BBC78752}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {870E6500-9282-40DA-838A-BD188A58E841}
+	EndGlobalSection
+EndGlobal
